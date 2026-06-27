@@ -1,0 +1,6 @@
+{
+  "name": "中国象棋网页版",
+  "description": "独立单页面中国象棋网页小游戏，支持人机对战与双人对战，包含完整规则、提示与悔棋功能。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
